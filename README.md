@@ -1,5 +1,11 @@
 # punxmsoft
 
-Company website for punxmsoft. Static site (`index.html`), deployed on Vercel at punxmsoft.vercel.app.
+Company website for punxmsoft, built with Next.js (App Router). Deployed on Vercel at punxmsoft.vercel.app.
 
-Light theme, with a local font picker next to the header menu (choose a font file, or pick an installed font in Chromium browsers).
+- Light theme, with a local font picker next to the header menu (choose a font file, or pick an installed font in Chromium browsers).
+- Products live in `lib/products.js`; add an entry there and its page is generated automatically.
+
+```
+npm install
+npm run dev
+```
