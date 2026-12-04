@@ -5,9 +5,14 @@ export default function Home() {
   return (
     <>
       <div className="hero">
-        <h1>Software products, built by punxmsoft.</h1>
-        <p>Keyboards, fonts, editors and tools for Android and Windows, plus the xnglo toolchain.</p>
+        <h1>Free software for xnglo and xskii4.</h1>
+        <p>punxmsoft rebuilds everyday software for xnglo codes, scripts and languages, so anyone can learn xnglo script alongside their own local language and use it for free.</p>
       </div>
+      <section id="about">
+        <h2>Why punxmsoft</h2>
+        <p>Punxm (pronounced Punam) is a girl's name. punxmsoft is built for girls like Punxm: she can easily learn xnglo script together with her local language, and start using xnglosoft products for free instead of buying MS Office.</p>
+        <p>Each product recreates software people already use, such as the keyboard, fonts, word processor, spreadsheet, presentations and text editor, on Android and Windows.</p>
+      </section>
       {platforms.map((pl) => (
         <section id={pl.id} key={pl.id}>
           <h2>{pl.title}</h2>
@@ -17,7 +22,7 @@ export default function Home() {
               <li key={p.slug}>
                 <Link className="item" href={`/products/${p.slug}`}>
                   <span className="name">{p.name}</span>
-                  <span className="src">{p.summary ? "Details" : ""}</span>
+                  <span className="src">{p.summary}</span>
                 </Link>
               </li>
             ))}

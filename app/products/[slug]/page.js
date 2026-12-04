@@ -23,7 +23,7 @@ export default async function Product({ params }) {
     <div className="page">
       <Link className="crumb" href={`/#${p.platform}`}>Back to {p.platform}</Link>
       <h1>{p.name}</h1>
-      <p>{p.summary || `${p.name} is a ${p.platform} product by punxmsoft. More details are coming soon.`}</p>
+      <p>{p.summary || `${p.name} is a free ${p.platform} product by punxmsoft. More details are coming soon.`}</p>
       {url && <a className="btn" href={url}>View on GitHub</a>}
     </div>
   );

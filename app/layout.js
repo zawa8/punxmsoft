@@ -4,7 +4,7 @@ import FontPicker from "../components/FontPicker";
 
 export const metadata = {
   title: "punxmsoft",
-  description: "Software products by punxmsoft: Android apps, Windows apps and the xnglo toolchain.",
+  description: "Free software for xnglo and xskii4 scripts and languages: Android apps, Windows apps and fonts.",
 };
 
 export default function RootLayout({ children }) {
@@ -15,6 +15,7 @@ export default function RootLayout({ children }) {
           <div className="bar">
             <Link className="logo" href="/">punxmsoft</Link>
             <nav aria-label="Main">
+              <Link href="/#about">about</Link>
               <Link href="/#xndroid">xndroid</Link>
               <Link href="/#windoz">windoz</Link>
               <Link href="/#xnglo">xnglo</Link>
