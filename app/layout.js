@@ -5,7 +5,7 @@ import { allFonts } from "../components/hsciifp/varfonts";
 
 export const metadata = {
   title: "punxmsoft",
-  description: "free software for xnglo and xskii4 scripts and languages: android apps, windows apps and fonts.",
+  description: "free software for xnglo xnd xskii4 scripts xnd languages: xndroid xpps, windows xpps xnd fonts.",
 };
 
 export default function RootLayout({ children }) {
