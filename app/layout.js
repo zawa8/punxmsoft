@@ -1,6 +1,7 @@
 import "./globals.css";
 import Link from "next/link";
 import FontPicker from "../components/FontPicker";
+import { allFonts } from "../components/hsciifp/varfonts";
 
 export const metadata = {
   title: "punxmsoft",
@@ -9,7 +10,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={allFonts.map((f) => f.variable).join(" ")}>
       <body>
         <header>
           <div className="bar">
