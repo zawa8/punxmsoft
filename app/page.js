@@ -6,7 +6,8 @@ export default function Home() {
     <>
       <div className="hero">
         <h1>Free software for xnglo and xskii4.</h1>
-        <p>punxmsoft rebuilds everyday software for xnglo codes, scripts and languages, so anyone can learn xnglo script alongside their own local language and use it for free.</p>
+        {/* xnglo_inglish text (made with the xnglo translator): x shows as A in each xnglo font */}
+        <p>punxmsoft rebuilds xweryday software for xnglo codes, scripts and languages, so anyone can learn xnglo script alongside their own local language and use it for free.</p>
       </div>
       <section id="about">
         <h2>Why punxmsoft</h2>
