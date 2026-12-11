@@ -48,9 +48,9 @@ export default function FontPicker() {
 
   return (
     <div className="fp">
-      <label htmlFor="font-select" className="sr-only">Font</label>
+      <label htmlFor="font-select" className="sr-only">font</label>
       <select id="font-select" value={selected} onChange={(e) => change(e.target.value)}>
-        <option value="">System Font</option>
+        <option value="">system font</option>
         {FONTS.map((f) => (
           <option key={f.id} value={f.id}>{f.name}</option>
         ))}
