@@ -38,3 +38,5 @@ footer{max-width:960px;margin:0 auto;padding:32px 20px 48px;color:var(--mute);fo
 @media(max-width:560px){nav{gap:12px}.bar{flex-wrap:wrap;gap:10px}}
 .src{text-align:right;max-width:58%;margin-left:16px}
 section>p+p{margin-top:-8px}
+
+.video{display:block;width:100%;max-width:720px;border-radius:12px;background:#000;border:1px solid var(--line)}
